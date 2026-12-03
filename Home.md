@@ -6,16 +6,16 @@
 
 | Oblast | Stručně |
 |---|---|
-| [[Připojení k přijímači|Pripojeni-k-prijimaci]] | najde přijímač v síti, přihlásí se heslem nebo klíčem, poradí s heslem, nastaví heslo čerstvému image |
-| [[Přijímač|Prijimac]] | přehled, heslo root, rodičovský zámek a PIN, disky, uvolnění vnitřní paměti, restart |
-| [[Ladění|Ladeni]] | tunery a družice (DiSEqC, automatický DiSEqC, kabel a pozemní), hledání kanálů, Fast Scan (CANAL+ a další) |
-| [[Editor kanálů|Editor-kanalu]] | přehledy TV a rádio, pořadí, přejmenování, kontrola, řazení, záloha a obnova seznamu |
-| [[Picony|Picony]] | aktuální picony z picons/picons ve všech stylech a velikostech, chybějící loga, aktualizace jedním klikem |
-| [[Emulátory a softcamy|Emulatory-a-softcamy]] | stav OSCamu, NCamu i CCcamu, CI sloty, úprava konfigurace, převod mezi emulátory, obnova ze záloh |
-| [[Pluginy a Archiv CZSK|Pluginy-a-Archiv-CZSK]] | hledání a instalace pluginů podle kategorií, softcam feed, nahrání .ipk, Archiv CZSK |
-| [[Image a multiboot|Image-a-multiboot]] | image z internetu, nahrání image ze ZIPu, multiboot sloty i na USB, záloha image a nastavení |
-| [[Soubory a terminál|Soubory-a-terminal]] | správce souborů počítač ↔ přijímač, terminál přímo v okně |
-| [[Časté otázky|Caste-otazky]] | když se nedaří připojit, hlášky při instalaci, Windows 7 |
+| [Připojení k přijímači](Pripojeni-k-prijimaci) | najde přijímač v síti, přihlásí se heslem nebo klíčem, poradí s heslem, nastaví heslo čerstvému image |
+| [Přijímač](Prijimac) | přehled, heslo root, rodičovský zámek a PIN, disky, uvolnění vnitřní paměti, restart |
+| [Ladění](Ladeni) | tunery a družice (DiSEqC, automatický DiSEqC, kabel a pozemní), hledání kanálů, Fast Scan (CANAL+ a další) |
+| [Editor kanálů](Editor-kanalu) | přehledy TV a rádio, pořadí, přejmenování, kontrola, řazení, záloha a obnova seznamu |
+| [Picony](Picony) | aktuální picony z picons/picons ve všech stylech a velikostech, chybějící loga, aktualizace jedním klikem |
+| [Emulátory a softcamy](Emulatory-a-softcamy) | stav OSCamu, NCamu i CCcamu, CI sloty, úprava konfigurace, převod mezi emulátory, obnova ze záloh |
+| [Pluginy a Archiv CZSK](Pluginy-a-Archiv-CZSK) | hledání a instalace pluginů podle kategorií, softcam feed, nahrání .ipk, Archiv CZSK |
+| [Image a multiboot](Image-a-multiboot) | image z internetu, nahrání image ze ZIPu, multiboot sloty i na USB, záloha image a nastavení |
+| [Soubory a terminál](Soubory-a-terminal) | správce souborů počítač ↔ přijímač, terminál přímo v okně |
+| [Časté otázky](Caste-otazky) | když se nedaří připojit, hlášky při instalaci, Windows 7 |
 
 ## Stažení
 
